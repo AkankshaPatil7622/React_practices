@@ -1,0 +1,12 @@
+.c1 {
+    width: 900px;
+    height: 400px;
+    margin: 100px auto;
+    border: 4px solid purple;
+
+}
+.p1 {
+    text-align: center;
+    color: purple;
+    font-family:'monospace';
+}
